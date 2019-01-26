@@ -31,12 +31,26 @@ The examples below are written for the account `rugk_testing@mastodon.social`. I
 
 1. Go to https://mastodon.social/@Gargron/100114728075404707.
 2. Click "Follow" button.
-3. **Expected:** get redirected to `https://mastodon.social/authorize_interaction?uri=Gargron@mastodon.social` (eventually after login):  
+3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=Gargron@mastodon.social` (eventually after login):  
   ![](mastoRedirectFollow.png)
   
 #### Interact
 
 1. Go to https://mastodon.social/@Gargron/100114728075404707.
 2. Click either the "Reply", "Boost" or "Fav" button.
-3. **Expected:** get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
+3. **Expected:** You get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
   ![](mastoRedirectInteract.png)
+
+### GNU Social
+
+**Note:** This is currently quite unreliable, as GNUSocial instances often do not trigger a redirect, but actually often open a popup on the site itself, where you are supposed to enter your ID.
+Unfortunately, this is not yet supported by this add-on.
+As a workaround, you can try opening the "Subscribe" button (link) in a new tab.
+
+1. Go to https://gnusocial.no/rms.
+2. Click on the "subscribe" button at the top right:  
+  ![](gnuSocialSubscribe.png)
+3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=rms@gnusocial.no` (eventually after login):  
+  ![](gnuSocialRedirectFollow.png)
+4. (test for [`040971d`](https://github.com/rugk/mastodon-simplified-federation/commit/040971d522f15df7d226c5af8af2509bce5d378a)) Click the back button of your browser.  
+    **Expected:** You should be at https://gnusocial.no/rms again.
