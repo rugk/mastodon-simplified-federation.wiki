@@ -6,6 +6,8 @@ Enter these Mastodon handles and click somewhere else. Check, if you get the exp
 |:-------------------------------|:-------------------------------------------------------------|:------------------------------------|
 | `` (empty)                     | Warning: "Please enter a Mastodon handle."                   | initial state when first installed  |
 | `username`                     | Error: "Invalid Mastodon handle."                            | syntax check                        |
+| `@social.wiuwiu.de`            | Error: "Invalid Mastodon handle."                            | syntax check (empty username)       |
+| `rugk@`                        | Error: "Invalid Mastodon handle."                            | syntax check (empty server)         |
 | `rugk@example.com`             | Error: "Entered server is no Mastodon instance"              | Mastodon server verification        |
 | `test@mastodon.social/test`    | Error: "Entered server is no Mastodon instance"              | Mastodon server verification        |
 | `iNA5gz7@mastodon.social`      | Error: "Entered Mastodon user does not exist on that server" | Mastodon user verification          |
@@ -21,4 +23,20 @@ Enter these Mastodon handles and click somewhere else. Check, if you get the exp
 
 **Prerequirement:** Setup a valid Mastodon handle in the config.
 
-TODO  
+The examples below are written for the account `rugk_testing@mastodon.social`. In your test, only the server URLs may be different.
+
+### Mastodon
+
+#### Follow
+
+1. Go to https://mastodon.social/@Gargron/100114728075404707.
+2. Click "Follow" button.
+3. **Expected:** get redirected to `https://mastodon.social/authorize_interaction?uri=Gargron@mastodon.social` (eventually after login):  
+  ![](mastoRedirectFollow.png)
+  
+#### Interact
+
+1. Go to https://mastodon.social/@Gargron/100114728075404707.
+2. Click either the "Reply", "Boost" or "Fav" button.
+3. **Expected:** get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
+  ![](mastoRedirectInteract.png)
