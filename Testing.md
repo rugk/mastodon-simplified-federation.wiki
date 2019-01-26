@@ -52,5 +52,5 @@ As a workaround, you can try opening the "Subscribe" button (link) in a new tab.
   ![](gnuSocialSubscribe.png)
 3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=rms@gnusocial.no` (eventually after login):  
   ![](gnuSocialRedirectFollow.png)
-4. (test for [`040971d`](https://github.com/rugk/mastodon-simplified-federation/commit/040971d522f15df7d226c5af8af2509bce5d378a)) Click the back button of your browser.  
+4. (test for [`e2c4dd0b`](https://github.com/rugk/mastodon-simplified-federation/commit/e2c4dd0b158d89bd38014e17dccb0daf7df2388f)) Click the back button of your browser.  
     **Expected:** You should be at https://gnusocial.no/rms again.
