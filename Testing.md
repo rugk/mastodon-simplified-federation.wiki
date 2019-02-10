@@ -41,6 +41,10 @@ The examples below are written for the account `rugk_testing@mastodon.social`. I
 3. **Expected:** You get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
   ![](mastoRedirectInteract.png)
 
+#### In both cases
+
+…try a right-click on an empty page. **Expected:** You should not be able to navigate back.
+
 ### GNU Social
 
 **Note:** This is currently quite unreliable, as GNUSocial instances often do not trigger a redirect, but actually often open a popup on the site itself, where you are supposed to enter your ID.
@@ -54,3 +58,22 @@ As a workaround, you can try opening the "Subscribe" button (link) in a new tab.
   ![](gnuSocialRedirectFollow.png)
 4. (test for [`e2c4dd0b`](https://github.com/rugk/mastodon-simplified-federation/commit/e2c4dd0b158d89bd38014e17dccb0daf7df2388f)) Click the back button of your browser.  
     **Expected:** You should be at https://gnusocial.no/rms again.
+
+### Pleroma
+
+#### Follow from user page
+
+1. Go to https://pl.vinzv.space/users/vinzv.
+2. Click on the "Remote follow" button.
+3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=vinzv@pl.vinzv.space` (eventually after login).
+4. (test for [`e2c4dd0b`](https://github.com/rugk/mastodon-simplified-federation/commit/e2c4dd0b158d89bd38014e17dccb0daf7df2388f)) Click the back button of your browser.  
+    **Expected:** You should be at https://pl.vinzv.space/users/vinzv again.
+
+#### Follow from foreign page
+
+1. Go to https://fediverse.network/fediverse.network.
+2. Click on “Follow changes at @fediversenetwork@fediverse.network”:  
+   ![](pleromaFediverseNetworkFollow.png)
+3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=fediversenetwork@fediverse.network`
+4. (test for [`e2c4dd0b`](https://github.com/rugk/mastodon-simplified-federation/commit/e2c4dd0b158d89bd38014e17dccb0daf7df2388f)) Click the back button of your browser.  
+   **Expected:** You should be at https://fediverse.network/fediverse.network again.
