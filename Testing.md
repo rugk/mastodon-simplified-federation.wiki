@@ -82,7 +82,7 @@ As a workaround, you can try opening the "Subscribe" button (link) in a new tab.
 
 1. Go to https://squeet.me/profile/nasa.
 2. Click on “Connect” or “Verbinden”:  
-   ![](pleromaVerbinden.png)
+   ![](friendicaVerbinden.png)
 3. **Expected:** You get redirected to https://social.wiuwiu.de/authorize_interaction?uri=nasa@squeet.me
 4. Click the back button of your browser.  
    **Expected:** You should be at https://squeet.me/profile/nasa again.
