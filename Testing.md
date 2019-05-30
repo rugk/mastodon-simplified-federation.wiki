@@ -77,3 +77,12 @@ As a workaround, you can try opening the "Subscribe" button (link) in a new tab.
 3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=fediversenetwork@fediverse.network`
 4. (test for [`e2c4dd0b`](https://github.com/rugk/mastodon-simplified-federation/commit/e2c4dd0b158d89bd38014e17dccb0daf7df2388f)) Click the back button of your browser.  
    **Expected:** You should be at https://fediverse.network/fediverse.network again.
+ 
+### Friendica
+
+1. Go to https://squeet.me/profile/nasa.
+2. Click on “Connect” or “Verbinden”:  
+   ![](pleromaVerbinden.png)
+3. **Expected:** You get redirected to https://social.wiuwiu.de/authorize_interaction?uri=nasa@squeet.me
+4. Click the back button of your browser.  
+   **Expected:** You should be at https://squeet.me/profile/nasa again.
