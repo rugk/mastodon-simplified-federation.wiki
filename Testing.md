@@ -17,7 +17,7 @@ Enter these Mastodon handles and click somewhere else. Check, if you get the exp
 | `test@httpstatuses.com/400`    | Error: "Verification failed"                                 | Server error (HTTP 400 Bad Request) |
 | `test@httpstatuses.com/200`    | Error: "Verification failed"                                 | Server error (no JSON response)     |
 | `rugk_testing@mastodon.social` | No error                                                     | valid testing account               |
-| `rugk@social.wiuwiu.de`        | No error                                                     | valid account                       |
+| `rugk@chaos.social`        | No error                                                     | valid account                       |
 
 ## Redirects
 
