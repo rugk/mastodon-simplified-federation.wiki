@@ -6,7 +6,7 @@ Enter these Mastodon handles and click somewhere else. Check, if you get the exp
 |:-------------------------------|:-------------------------------------------------------------|:------------------------------------|
 | `` (empty)                     | Warning: "Please enter a Mastodon handle."                   | initial state when first installed  |
 | `username`                     | Error: "Invalid Mastodon handle."                            | syntax check                        |
-| `@chaos,social`                | Error: "Invalid Mastodon handle."                            | syntax check (empty username)       |
+| `@chaos.social`                | Error: "Invalid Mastodon handle."                            | syntax check (empty username)       |
 | `rugk@`                        | Error: "Invalid Mastodon handle."                            | syntax check (empty server)         |
 | `rugk@example.com`             | Error: "Entered server is no Mastodon instance"              | Mastodon server verification        |
 | `test@mastodon.social/test`    | Error: "Entered server is no Mastodon instance"              | Mastodon server verification        |
