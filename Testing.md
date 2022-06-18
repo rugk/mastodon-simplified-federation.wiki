@@ -41,6 +41,11 @@ The examples below are written for the account `rugk_testing@mastodon.social`. I
 3. **Expected:** You get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
   ![](mastoRedirectInteract.png)
 
+**In addition**:
+* Do check the same with (ref [#71](https://github.com/rugk/mastodon-simplified-federation/issues/71))…
+  * https://types.pl/@emacsomancer/108431355656120911 (a custom fork of Mastodon)
+  * https://mellified.men/@srol/108472559455355925 (unauthenticated API access to toots disabled)
+
 #### In both cases
 
 …try a right-click on an empty page. **Expected:** You should not be able to navigate back.
