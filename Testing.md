@@ -39,7 +39,7 @@ The examples below are written for the account `rugk_testing@mastodon.social`. I
 #### Interact
 
 1. Go to https://mastodon.social/@Gargron/100114728075404707.
-2. Click either the "Reply", "Boost" or "Fav" button.
+2. Click either the "Reply", "Boost" or "Fav" button. (Please test with _all buttons_.)
 3. **Expected:** You get redirected to `https://mastodon.social/web/statuses/100114728075404707` (eventually after login):  
   ![](mastoRedirectInteract.png)
 
