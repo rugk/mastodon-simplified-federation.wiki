@@ -31,7 +31,7 @@ The examples below are written for the account `rugk_testing@mastodon.social`. I
 
 #### Follow
 
-1. Go to https://mastodon.social/@Gargron/100114728075404707.
+1. Go to https://mastodon.social/@Gargron.
 2. Click "Follow" button.
 3. **Expected:** You get redirected to `https://mastodon.social/authorize_interaction?uri=Gargron@mastodon.social` (eventually after login):  
   ![](mastoRedirectFollow.png)
