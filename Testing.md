@@ -13,9 +13,9 @@ Enter these Mastodon handles and click somewhere else. Check, if you get the exp
 | `iNA5gz7@mastodon.social`      | Error: "Entered Mastodon user does not exist on that server" | Mastodon user verification          |
 | `bla@http.badssl.com`          | Error: "Mastodon server could not be contacted"              | Network error (HTTPS requirement)   |
 | `bla@samefakedomain.example`   | Error: "Mastodon server could not be contacted"              | Network error (DNS)                 |
-| `test@https://httpbin.org/status/500`    | Error: "Verification failed"                                 | Server error (HTTP 500/server down) |
-| `test@https://httpbin.org/status/400`    | Error: "Verification failed"                                 | Server error (HTTP 400 Bad Request) |
-| `test@https://httpbin.org/status/200`    | Error: "Verification failed"                                 | Server error (no JSON response)     |
+| `test@httpbin.org/status/500`    | Error: "Verification failed"                                 | Server error (HTTP 500/server down) |
+| `test@httpbin.org/status/400`    | Error: "Verification failed"                                 | Server error (HTTP 400 Bad Request) |
+| `test@httpbin.org/status/200`    | Error: "Verification failed"                                 | Server error (no JSON response)     |
 | `rugk_testing@mastodon.social` | No error                                                     | valid testing account               |
 | `rugk@chaos.social`        | No error                                                     | valid account                       |
 
